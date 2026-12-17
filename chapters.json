@@ -1,0 +1,46 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. What a reader brings to a story"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Connect events by their causes"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Scripts for familiar situations"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Planning beyond familiar routines"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Explaining behavior through goals"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Long-running patterns behind particular goals"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Turning narratives into representations"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. What the programs make explicit"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. How structured knowledge might develop"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "References and integration questions"
+  }
+]
